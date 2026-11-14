@@ -13,7 +13,7 @@ summary: "把中文独立博客列表做成了一座 3D 城市，每个博客一
 
 于是我把它做成了 **Blog City**：一座可以飞的 3D 像素城市，每个博客一栋楼。刚发过文的楼很高、窗很亮；一年没动静的楼缩在城郊，灯稀稀拉拉。点开一栋楼，镜头飞过去，弹出卡片：楼高、活跃度、最近发文时间、标签，还有一个直接打开博客的入口。
 
-![2026/city-overview.webp](https://img.mukunjin.com/2026/city-overview.webp)
+![2026/blog-city-overview.webp](https://img.mukunjin.com/2026/blog-city-overview.webp)
 
 ![2026/building-positioning.webp](https://img.mukunjin.com/2026/building-positioning.webp)
 
